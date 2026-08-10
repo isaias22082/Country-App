@@ -1,0 +1,16 @@
+<country-search-input placeholder="Buscar por capital" (value)="onSearch($event)"/>
+
+<country-list
+  [countries]="countries()"
+/>
+
+
+<!-- @if (isLoading()) {
+  <p>Cargando...</p>
+} @else if (isError()) {
+  <p class="text-error">{{ isError() }}</p>
+} @else if (countries().length === 0) {
+  <p>No se encontraron resultados.</p>
+} @else {
+  <country-list [countries]="countries()" />
+} -->

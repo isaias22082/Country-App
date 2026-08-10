@@ -1,0 +1,43 @@
+<section>
+
+  <table class="table table-md mt-2 w-full">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Icon</th>
+        <th>Bandera</th>
+        <th>Nombre</th>
+        <th>Capital</th>
+        <th>Poblacion</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (country of countries(); track country.uuid; let index = $index) {
+        <tr>
+          <td>{{ index + 1 }}</td>
+          <td>
+            <img [src]="country.iconPng" [alt]="country.name" class="w-6 h-6 rounded-full object-cover">
+          </td>
+          <td>
+            <img
+              [src]="country.flagSvg"
+              [alt]="country.name"
+              class="w-10">
+          </td>
+          <td>{{ country.name }}</td>
+          <td>{{ country.capitals }}</td>
+          <td>{{ country.population }}</td>
+          <td>
+            <a
+              class="link-primary">
+              Ver mas Informacion
+            </a>
+
+          </td>
+        </tr>
+      }
+    </tbody>
+  </table>
+
+</section>

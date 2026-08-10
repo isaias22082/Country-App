@@ -42,3 +42,6 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+# Environment files con datos sensibles
+src/environments/environment.ts
